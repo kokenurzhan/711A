@@ -459,3 +459,21 @@ button{background:none;border:0;cursor:pointer}
 @media(hover:hover) and (pointer:fine){.pcard__wa:hover{background:var(--heat-2)}.pcard__pdf:hover{background:var(--paper-2)}}
 @media(max-width:1020px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.pgrid{grid-template-columns:1fr}}
+
+/* iteration 6: compact catalog */
+.cat .lead-txt{font-size:15px;line-height:1.55;max-width:62ch}
+.cat .sec__head{margin-bottom:22px}
+.pgrid{gap:14px}
+.pcard__media{aspect-ratio:auto;height:150px;padding:10px 0 4px}
+.pcard__body{padding:14px 16px 16px}
+.pcard__code{font-size:12px}
+.pcard__name{margin-top:6px;font-size:16.5px;line-height:1.25}
+.pcard__dn{margin-top:8px;font-size:12.5px}
+.pcard__dn b{font-size:13px;padding:2px 7px}
+.pcard__desc{margin-top:8px;font-size:13.5px;line-height:1.45}
+.pcard__key{margin-top:10px}
+.pcard__key>div,.pcard__spec>div{padding:6px 0;font-size:12.5px;gap:10px}
+.pcard__more summary{padding:8px 0;font-size:13px}
+.pcard__acts{margin-top:10px}
+.pcard__acts a,.pcard__acts span{min-height:40px;padding:8px;font-size:13px}
+@media(max-width:640px){.pcard__media{height:170px}}
