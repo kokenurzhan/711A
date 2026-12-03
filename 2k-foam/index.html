@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Сырьё для напыляемого ППУ · GNS</title>
+<meta name="description" content="Сырьё для напыляемого пенополиуретана напрямую с завода GNS. Компоненты A и B, подбор марки и расчёт расхода, проверенные бригады-партнёры по Казахстану.">
+<meta property="og:title" content="Сырьё для напыляемого ППУ · GNS">
+<meta property="og:description" content="Тёплый дом одним слоем. Рассчитайте стоимость материала.">
+<meta property="og:image" content="assets/v/hs1.jpg">
+<meta name="theme-color" content="#0f1012">
+<link rel="alternate" hreflang="ru" href="index.html"><link rel="alternate" hreflang="kk" href="kk.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@500;600;700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr__in">
+    <a href="#top" class="logo" aria-label="GNS, наверх"><b>GNS</b><span>Сырьё для ППУ</span></a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="#factory">Завод</a><a href="#spray">Для напыления</a><a href="#pour">Для заливки</a><a href="#benefits">Преимущества</a><a href="#apps">Применение</a>
+    </nav>
+    <a class="lang" href="kk.html" hreflang="kk" lang="kk" aria-label="Қазақ тіліндегі нұсқа">ҚАЗ</a>
+    <a class="hdr__tel" href="tel:+77015756789">8 701 575 67 89</a>
+    <a class="btn btn--sm btn--light" href="#top">Рассчитать стоимость</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__media" aria-hidden="true">
+    <video class="on" muted playsinline autoplay preload="auto" poster="assets/v/hs1.jpg" src="assets/v/hs1.mp4"></video>
+    <video muted playsinline preload="none" poster="assets/v/hs3.jpg" data-src="assets/v/hs3.mp4"></video>
+    <video muted playsinline preload="none" poster="assets/v/hs4.jpg" data-src="assets/v/hs4.mp4"></video>
+  </div>
+  <div class="wrap hero__in">
+    <div class="hero__txt">
+      <p class="hero__badge">Сырьё напрямую с завода</p>
+      <h1 class="hero__h hero__h--sm">Компоненты для ППУ <a class="hero__flink" href="#factory"><em>от завода GNS</em></a></h1>
+      <div class="hcat">
+        <a class="hcat__tile" href="#spray">
+          <img src="assets/v/gun.jpg" alt="Напыление пенополиуретана из пистолета">
+          <span class="hcat__txt"><b>Компоненты для утепления</b><span>Напыляемый ППУ · 6 марок</span></span>
+          <i class="hcat__go" aria-hidden="true">→</i>
+        </a>
+        <a class="hcat__tile" href="#pour">
+          <img src="assets/img/b/panel.jpg" alt="Сэндвич-панель с сердечником из ППУ">
+          <span class="hcat__txt"><b>Компоненты для заливки</b><span>Панели, профили, оборудование · 6 марок</span></span>
+          <i class="hcat__go" aria-hidden="true">→</i>
+        </a>
+      </div>
+    </div>
+
+    <form class="lead" id="lead" novalidate>
+      <h2 class="lead__h">Рассчитать стоимость материала</h2>
+      <p class="lead__p">Подберём марку, посчитаем сырьё и порекомендуем бригаду</p>
+      <fieldset class="lead__f">
+        <legend>Что утепляем</legend>
+        <div class="opts">
+          <label><input type="radio" name="type" value="Частный дом" checked><span>Дом</span></label>
+          <label><input type="radio" name="type" value="Мансарда / кровля"><span>Кровля</span></label>
+          <label><input type="radio" name="type" value="Склад / ангар"><span>Склад, ангар</span></label>
+          <label><input type="radio" name="type" value="Холодильная камера"><span>Холод</span></label>
+          <label><input type="radio" name="type" value="Фундамент / подвал"><span>Фундамент</span></label>
+          <label><input type="radio" name="type" value="Другое"><span>Другое</span></label>
+        </div>
+      </fieldset>
+      <div class="lead__row">
+        <label class="fld"><span>Город</span>
+          <select name="city">
+            <option>Алматы</option><option>Астана</option><option>Шымкент</option><option>Караганда</option><option>Актобе</option><option>Атырау</option><option>Актау</option><option>Усть-Каменогорск</option><option>Павлодар</option><option>Костанай</option><option>Тараз</option><option>Другой город</option>
+          </select></label>
+        <label class="fld"><span>Площадь, м²</span><input name="area" type="number" inputmode="numeric" min="1" placeholder="120"></label>
+      </div>
+      <label class="fld"><span>Телефон</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></label>
+      <button class="btn btn--primary btn--block" type="submit">Получить расчёт</button>
+      <p class="lead__note" id="leadNote">Или позвоните: <a href="tel:+77015756789">8 701 575 67 89</a></p>
+    </form>
+  </div>
+</section>
+
+<!-- TRUST -->
+<div class="trust">
+  <div class="wrap trust__in">
+    <span>Собственное производство GNS</span>
+    <span><b>90+</b> стран экспорта</span>
+    <span><b>60+</b> производственных линий</span>
+    <span>ISO 9001 · 14001 · 45001</span>
+    <span>Партнёр DuPont</span>
+  </div>
+</div>
+
+<!-- FACTORY -->
+<section class="sec sec--dark factory" id="factory">
+  <div class="factory__hero rv">
+    <img loading="lazy" src="assets/img/factory.jpg" alt="Завод GNS, вид сверху">
+    <div class="wrap factory__cap">
+      <h2 class="h2">Большой завод. <em>Стабильное качество.</em></h2>
+      <p class="lead-txt">Сырьё производит GNS: собственные лаборатории, десятки производственных линий и поставки в 90+ стран. Каждая партия проходит заводской контроль.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="fstats rv">
+      <div><b>90+</b><span>стран экспорта</span></div>
+      <div><b>60+</b><span>производственных линий</span></div>
+      <div><b>3 ISO</b><span>9001 · 14001 · 45001</span></div>
+      <div><b>24 ч</b><span>ответ по качеству</span></div>
+    </div>
+
+    <div class="fgal">
+      <figure class="fg--a rv"><img loading="lazy" src="assets/img/f/hall.jpg" alt="Цех с ёмкостями для сырья"><figcaption>Цех хранения и подготовки сырья</figcaption></figure>
+      <figure class="fg--b rv"><img loading="lazy" src="assets/img/f/lab.jpg" alt="Лаборант проверяет образец"><figcaption>Контроль каждой партии в лаборатории</figcaption></figure>
+      <figure class="fg--c rv"><img loading="lazy" src="assets/img/f/machines.jpg" alt="Линия розлива"><figcaption>Автоматические линии розлива</figcaption></figure>
+      <figure class="fg--d rv"><img loading="lazy" src="assets/img/f/reactors.jpg" alt="Реакторы"><figcaption>Реакторы</figcaption></figure>
+      <figure class="fg--e rv"><img loading="lazy" src="assets/img/f/line.jpg" alt="Производственная линия"><figcaption>Производственная линия</figcaption></figure>
+    </div>
+
+    <div class="partners rv">
+      <h3>Генеральные партнёры</h3>
+      <div class="marq" aria-label="Партнёры: DuPont, BASF, Wanhua, Huntsman">
+        <ul class="marq__track"><li class="plogo"><img src="assets/img/f/dupont.png" alt="DuPont"></li><li class="plogo"><img src="assets/img/f/basf.svg" alt="BASF"></li><li class="plogo"><img src="assets/img/f/wanhua.png" alt="Wanhua"></li><li class="plogo"><img src="assets/img/f/huntsman.svg" alt="Huntsman"></li><li class="plogo" aria-hidden="true"><img src="assets/img/f/dupont.png" alt=""></li><li class="plogo" aria-hidden="true"><img src="assets/img/f/basf.svg" alt=""></li><li class="plogo" aria-hidden="true"><img src="assets/img/f/wanhua.png" alt=""></li><li class="plogo" aria-hidden="true"><img src="assets/img/f/huntsman.svg" alt=""></li><li class="plogo" aria-hidden="true"><img src="assets/img/f/dupont.png" alt=""></li><li class="plogo" aria-hidden="true"><img src="assets/img/f/basf.svg" alt=""></li><li class="plogo" aria-hidden="true"><img src="assets/img/f/wanhua.png" alt=""></li><li class="plogo" aria-hidden="true"><img src="assets/img/f/huntsman.svg" alt=""></li><li class="plogo" aria-hidden="true"><img src="assets/img/f/dupont.png" alt=""></li><li class="plogo" aria-hidden="true"><img src="assets/img/f/basf.svg" alt=""></li><li class="plogo" aria-hidden="true"><img src="assets/img/f/wanhua.png" alt=""></li><li class="plogo" aria-hidden="true"><img src="assets/img/f/huntsman.svg" alt=""></li></ul>
+      </div>
+    </div>
+
+    <div class="certs rv">
+      <div class="certs__head">
+        <h3>Сертификаты и награды</h3>
+        <p>Международная сертификация продукции и членство в отраслевых ассоциациях.</p>
+      </div>
+      <div class="certs__row">
+        <figure class="cert cert--logos"><img loading="lazy" src="assets/img/certs.jpg" alt="CE, BSI, ASTM, SGS, Bureau Veritas, TÜV SÜD, FDA, ISO 14001, ISO 9001"></figure>
+        <figure class="cert"><img loading="lazy" src="assets/img/f/c_5a.jpg" alt="Сертификат поставщика 5A"></figure>
+        <figure class="cert"><img loading="lazy" src="assets/img/f/c_top500.jpg" alt="TOP-500 поставщиков"></figure>
+        <figure class="cert"><img loading="lazy" src="assets/img/f/c_green.jpg" alt="Зелёные стройматериалы"></figure>
+        <figure class="cert"><img loading="lazy" src="assets/img/f/c_water.jpg" alt="Член ассоциации гидроизоляции"></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATALOG: SPRAY -->
+<section class="sec cat" id="spray">
+  <div class="wrap">
+    <header class="sec__head rv">
+      <h2 class="h2">Компоненты <em>для утепления</em></h2>
+      <p class="lead-txt">Системы для напыления: компонент A (полиол, синяя бочка) и B (изоцианат, красная бочка). Чем выше плотность, тем прочнее и теплее слой. Лёгкие марки с открытой ячейкой лучше гасят шум. Плотность указана <b>в слое</b>, то есть в готовом покрытии.</p>
+    </header>
+    <div class="pgrid">
+      <article class="pcard rv">
+        <div class="pcard__media"><img loading="lazy" src="assets/img/b/s_open.jpg" alt="Бочки компонентов A и B и образец пены, марка 6012-WA"></div>
+        <div class="pcard__body">
+          <p class="pcard__code">GNS 6012-WA</p>
+          <h3 class="pcard__name">Открытоячеистая пена для шумоизоляции на воде</h3>
+          <p class="pcard__dn"><b>12 кг/м³</b> в слое</p>
+          <p class="pcard__desc">Самая лёгкая пена линейки: мягкая, хорошо гасит шум, минимальный расход на объём.</p>
+          <dl class="pcard__key"><div><dt>Плотность в слое</dt><dd>12 ± 2 кг/м³ (готовое покрытие)</dd></div><div><dt>Расход</dt><dd>0,72–0,80 кг/м² при толщине 5 см (лето)</dd></div><div><dt>Теплопроводность</dt><dd>&lt; 0,040 Вт/(м·К)</dd></div><div><dt>Горючесть</dt><dd>B3 (DIN 4102)</dd></div></dl>
+          <details class="pcard__more">
+            <summary>Все характеристики<i aria-hidden="true"></i></summary>
+            <dl class="pcard__spec"><div><dt>Плотность свободного вспенивания</dt><dd>10 ± 2 кг/м³ (пена без ограничения, для сравнения с заливочными)</dd></div><div><dt>Выход с комплекта</dt><dd>470 кг: ≈ 29,4–32,6 м³ пены, это 590–655 м² слоем 5 см</dd></div><div><dt>Вспениватель</dt><dd>Вода, без фреонов</dd></div><div><dt>Тара</dt><dd>A (полиол): бочка 220 кг · B (изоцианат): бочка 250 кг</dd></div><div><dt>Температура</dt><dd>Сырьё от +45 °C, установка 50 °C; воздух и основание от +5 °C</dd></div><div><dt>Хранение</dt><dd>15–25 °C, герметично. Срок: A: 4 мес., B: 12 мес.</dd></div><div><dt>Применение</dt><dd>Звукоизоляция перегородок и перекрытий, заполнение каркасных стен внутри дома.</dd></div></dl>
+          </details>
+          <div class="pcard__acts"><a class="pcard__wa" data-wa="6012-WA" href="#">Заказать</a><a class="pcard__pdf" href="docs/6012-WA-SPRAY.pdf" target="_blank" rel="noopener">Техкарта PDF</a></div>
+        </div>
+      </article>
+      <article class="pcard rv">
+        <div class="pcard__media"><img loading="lazy" src="assets/img/b/s_open.jpg" alt="Бочки компонентов A и B и образец пены, марка 6010-WA"></div>
+        <div class="pcard__body">
+          <p class="pcard__code">GNS 6010-WA</p>
+          <h3 class="pcard__name">Открытоячеистая пена для тепло- и шумоизоляции на воде</h3>
+          <p class="pcard__dn"><b>14 кг/м³</b> в слое</p>
+          <p class="pcard__desc">Лёгкая пена для тишины и тепла внутри помещений, дышащий слой.</p>
+          <dl class="pcard__key"><div><dt>Плотность в слое</dt><dd>14 ± 2 кг/м³ (готовое покрытие)</dd></div><div><dt>Расход</dt><dd>0,84–0,93 кг/м² при толщине 5 см (лето)</dd></div><div><dt>Теплопроводность</dt><dd>&lt; 0,040 Вт/(м·К)</dd></div><div><dt>Горючесть</dt><dd>B3 (DIN 4102)</dd></div></dl>
+          <details class="pcard__more">
+            <summary>Все характеристики<i aria-hidden="true"></i></summary>
+            <dl class="pcard__spec"><div><dt>Плотность свободного вспенивания</dt><dd>10 ± 2 кг/м³ (пена без ограничения, для сравнения с заливочными)</dd></div><div><dt>Выход с комплекта</dt><dd>470 кг: ≈ 25,2–28,0 м³ пены, это 505–560 м² слоем 5 см</dd></div><div><dt>Вспениватель</dt><dd>Вода, без фреонов</dd></div><div><dt>Тара</dt><dd>A (полиол): бочка 220 кг · B (изоцианат): бочка 250 кг</dd></div><div><dt>Температура</dt><dd>Сырьё от +45 °C, установка 50 °C; воздух и основание от +5 °C</dd></div><div><dt>Хранение</dt><dd>15–25 °C, герметично. Срок: A: 6 мес., B: 12 мес.</dd></div><div><dt>Применение</dt><dd>Звукоизоляция и утепление мансард, каркасных стен и перекрытий внутри помещений.</dd></div></dl>
+          </details>
+          <div class="pcard__acts"><a class="pcard__wa" data-wa="6010-WA" href="#">Заказать</a><a class="pcard__pdf" href="docs/6010-WA-SPRAY TDS (eng).pdf" target="_blank" rel="noopener">Техкарта PDF</a></div>
+        </div>
+      </article>
+      <article class="pcard rv">
+        <div class="pcard__media"><img loading="lazy" src="assets/img/b/s_mid.jpg" alt="Бочки компонентов A и B и образец пены, марка 6030-WA"></div>
+        <div class="pcard__body">
+          <p class="pcard__code">GNS 6030-WA</p>
+          <h3 class="pcard__name">Универсальная пена средней плотности на воде</h3>
+          <p class="pcard__dn"><b>30 кг/м³</b> в слое</p>
+          <p class="pcard__desc">Плотнее и прочнее лёгких марок. Наш базовый расчёт: 1,8–2 кг/м² при 5 см.</p>
+          <dl class="pcard__key"><div><dt>Плотность в слое</dt><dd>30 ± 2 кг/м³ (готовое покрытие)</dd></div><div><dt>Расход</dt><dd>1,80–2,00 кг/м² при толщине 5 см (лето)</dd></div><div><dt>Теплопроводность</dt><dd>&lt; 0,040 Вт/(м·К)</dd></div><div><dt>Горючесть</dt><dd>Не указана в техкарте, уточняйте</dd></div></dl>
+          <details class="pcard__more">
+            <summary>Все характеристики<i aria-hidden="true"></i></summary>
+            <dl class="pcard__spec"><div><dt>Плотность свободного вспенивания</dt><dd>25 ± 2 кг/м³ (пена без ограничения, для сравнения с заливочными)</dd></div><div><dt>Выход с комплекта</dt><dd>470 кг: ≈ 11,8–13,1 м³ пены, это 235–260 м² слоем 5 см</dd></div><div><dt>Вспениватель</dt><dd>Вода, без фреонов</dd></div><div><dt>Тара</dt><dd>A (полиол): бочка 220 кг · B (изоцианат): бочка 250 кг</dd></div><div><dt>Температура</dt><dd>Сырьё от +45 °C, установка 50 °C; воздух и основание от +5 °C</dd></div><div><dt>Хранение</dt><dd>15–25 °C, герметично. Срок: A: 4 мес., B: 12 мес.</dd></div><div><dt>Применение</dt><dd>Утепление стен, кровли, перекрытий, складов, где нужна прочность выше лёгкой пены.</dd></div></dl>
+          </details>
+          <div class="pcard__acts"><a class="pcard__wa" data-wa="6030-WA" href="#">Заказать</a><a class="pcard__pdf" href="docs/6030-WA-SPRAY_RU.pdf" target="_blank" rel="noopener">Техкарта PDF</a></div>
+        </div>
+      </article>
+      <article class="pcard rv">
+        <div class="pcard__media"><img loading="lazy" src="assets/img/b/s_c3.jpg" alt="Бочки компонентов A и B и образец пены, марка 1036"></div>
+        <div class="pcard__body">
+          <p class="pcard__code">GNS 1036</p>
+          <h3 class="pcard__name">Закрытоячеистая пена для теплоизоляции</h3>
+          <p class="pcard__dn"><b>41 кг/м³</b> в слое</p>
+          <p class="pcard__desc">Жёсткая пена с закрытой ячейкой более 95%: держит тепло и не пропускает влагу.</p>
+          <dl class="pcard__key"><div><dt>Плотность в слое</dt><dd>41 ± 3 кг/м³ (готовое покрытие)</dd></div><div><dt>Расход</dt><dd>2,46–2,73 кг/м² при толщине 5 см (лето)</dd></div><div><dt>Теплопроводность</dt><dd>&lt; 0,023 Вт/(м·К)</dd></div><div><dt>Горючесть</dt><dd>B3 (DIN 4102)</dd></div></dl>
+          <details class="pcard__more">
+            <summary>Все характеристики<i aria-hidden="true"></i></summary>
+            <dl class="pcard__spec"><div><dt>Плотность свободного вспенивания</dt><dd>34 ± 3 кг/м³ (пена без ограничения, для сравнения с заливочными)</dd></div><div><dt>Выход с комплекта</dt><dd>450 кг: ≈ 8,2–9,1 м³ пены, это 165–185 м² слоем 5 см</dd></div><div><dt>Вспениватель</dt><dd>HFC-245fa</dd></div><div><dt>Тара</dt><dd>A (полиол): бочка 200 кг · B (изоцианат): бочка 250 кг</dd></div><div><dt>Температура</dt><dd>Сырьё от +45 °C, установка 45–48 °C; воздух и основание от +5 °C</dd></div><div><dt>Хранение</dt><dd>15–25 °C, герметично. Срок: A: 6 мес., B: 12 мес.</dd></div><div><dt>Применение</dt><dd>Утепление домов, складов, ангаров, кровель и фасадов.</dd></div></dl>
+          </details>
+          <div class="pcard__acts"><a class="pcard__wa" data-wa="1036" href="#">Заказать</a><a class="pcard__pdf" href="docs/1036-SPRAY TDS.pdf" target="_blank" rel="noopener">Техкарта PDF</a></div>
+        </div>
+      </article>
+      <article class="pcard rv">
+        <div class="pcard__media"><img loading="lazy" src="assets/img/b/s_c1.jpg" alt="Бочки компонентов A и B и образец пены, марка 5036-HFO"></div>
+        <div class="pcard__body">
+          <p class="pcard__code">GNS 5036-HFO</p>
+          <h3 class="pcard__name">Закрытоячеистая пена для теплоизоляции на HFO</h3>
+          <p class="pcard__dn"><b>41 кг/м³</b> в слое</p>
+          <p class="pcard__desc">Самая тёплая пена линейки на экологичном вспенивателе HFO с низким GWP.</p>
+          <dl class="pcard__key"><div><dt>Плотность в слое</dt><dd>41 ± 2 кг/м³ (готовое покрытие)</dd></div><div><dt>Расход</dt><dd>2,46–2,73 кг/м² при толщине 5 см (лето)</dd></div><div><dt>Теплопроводность</dt><dd>&lt; 0,022 Вт/(м·К)</dd></div><div><dt>Горючесть</dt><dd>B3 (DIN 4102)</dd></div></dl>
+          <details class="pcard__more">
+            <summary>Все характеристики<i aria-hidden="true"></i></summary>
+            <dl class="pcard__spec"><div><dt>Плотность свободного вспенивания</dt><dd>34 ± 2 кг/м³ (пена без ограничения, для сравнения с заливочными)</dd></div><div><dt>Выход с комплекта</dt><dd>450 кг: ≈ 8,2–9,1 м³ пены, это 165–185 м² слоем 5 см</dd></div><div><dt>Вспениватель</dt><dd>Вода + HFO</dd></div><div><dt>Тара</dt><dd>A (полиол): бочка 200 кг · B (изоцианат): бочка 250 кг</dd></div><div><dt>Температура</dt><dd>Сырьё от +45 °C, установка 45–48 °C; воздух и основание от +5 °C</dd></div><div><dt>Хранение</dt><dd>15–25 °C, герметично. Срок: A: 5 мес., B: 12 мес.</dd></div><div><dt>Применение</dt><dd>Максимум тепла при минимальной толщине: дома, кровли, холодильные камеры.</dd></div></dl>
+          </details>
+          <div class="pcard__acts"><a class="pcard__wa" data-wa="5036-HFO" href="#">Заказать</a><a class="pcard__pdf" href="docs/5036-HFO-SPRAY.pdf" target="_blank" rel="noopener">Техкарта PDF</a></div>
+        </div>
+      </article>
+      <article class="pcard rv">
+        <div class="pcard__media"><img loading="lazy" src="assets/img/b/s_c2.jpg" alt="Бочки компонентов A и B и образец пены, марка 4040-WA"></div>
+        <div class="pcard__body">
+          <p class="pcard__code">GNS 4040-WA</p>
+          <h3 class="pcard__name">Закрытоячеистая пена высокой плотности на воде</h3>
+          <p class="pcard__dn"><b>52 кг/м³</b> в слое</p>
+          <p class="pcard__desc">Самая прочная напыляемая марка: выдерживает нагрузку, по ней можно ходить.</p>
+          <dl class="pcard__key"><div><dt>Плотность в слое</dt><dd>52 ± 3 кг/м³ (готовое покрытие)</dd></div><div><dt>Расход</dt><dd>3,12–3,47 кг/м² при толщине 5 см (лето)</dd></div><div><dt>Теплопроводность</dt><dd>&lt; 0,025 Вт/(м·К)</dd></div><div><dt>Горючесть</dt><dd>B3 (DIN 4102)</dd></div></dl>
+          <details class="pcard__more">
+            <summary>Все характеристики<i aria-hidden="true"></i></summary>
+            <dl class="pcard__spec"><div><dt>Плотность свободного вспенивания</dt><dd>40 ± 2 кг/м³ (пена без ограничения, для сравнения с заливочными)</dd></div><div><dt>Выход с комплекта</dt><dd>470 кг: ≈ 6,8–7,5 м³ пены, это 135–150 м² слоем 5 см</dd></div><div><dt>Вспениватель</dt><dd>Вода, без фреонов</dd></div><div><dt>Тара</dt><dd>A (полиол): бочка 220 кг · B (изоцианат): бочка 250 кг</dd></div><div><dt>Температура</dt><dd>Сырьё от +45 °C, установка 50 °C; воздух и основание от +5 °C</dd></div><div><dt>Хранение</dt><dd>15–25 °C, герметично. Срок: A: 6 мес., B: 12 мес.</dd></div><div><dt>Применение</dt><dd>Кровли, фундаменты, полы, холодильные камеры и места с нагрузкой.</dd></div></dl>
+          </details>
+          <div class="pcard__acts"><a class="pcard__wa" data-wa="4040-WA" href="#">Заказать</a><a class="pcard__pdf" href="docs/4040-WA-SPRAY (eng).pdf" target="_blank" rel="noopener">Техкарта PDF</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CATALOG: POUR -->
+<section class="sec sec--alt cat" id="pour">
+  <div class="wrap">
+    <header class="sec__head rv">
+      <h2 class="h2">Компоненты <em>для заливки</em></h2>
+      <p class="lead-txt">Заливочные системы для производства: сэндвич-панели, оконные профили, холодильное оборудование. Данные из каталога GNS, полную техкарту пришлём по запросу. Плотность указана <b>в свободном вспенивании</b>: в готовом изделии она выше, потому что пену уплотняют в форме.</p>
+    </header>
+    <div class="pgrid">
+      <article class="pcard rv">
+        <div class="pcard__media"><img loading="lazy" src="assets/img/b/p_3.jpg" alt="Бочки компонентов A и B и образец пены, марка 1023-CP"></div>
+        <div class="pcard__body">
+          <p class="pcard__code">GNS 1023-CP</p>
+          <h3 class="pcard__name">Заливочная система для холодильного оборудования</h3>
+          <p class="pcard__dn"><b>23 кг/м³</b> в свободном вспенивании</p>
+          <p class="pcard__desc">Тёплая заливочная система для холодильного оборудования.</p>
+          <dl class="pcard__key"><div><dt>Плотность свободного вспенивания</dt><dd>23 ± 1 кг/м³. В готовом изделии выше: пену уплотняют в форме</dd></div><div><dt>Прочность на сжатие</dt><dd>&gt; 150 кПа</dd></div><div><dt>Теплопроводность</dt><dd>&lt; 0,019 Вт/(м·К)</dd></div><div><dt>Горючесть</dt><dd>Не указана, уточняйте</dd></div></dl>
+          <details class="pcard__more">
+            <summary>Все характеристики<i aria-hidden="true"></i></summary>
+            <dl class="pcard__spec"><div><dt>Вспениватель</dt><dd>Вода + циклопентан</dd></div><div><dt>Тара</dt><dd>A (полиол): бочка 220 кг · B (изоцианат): бочка 250 кг</dd></div><div><dt>Расход и выход</dt><dd>Зависят от объёма формы и степени уплотнения. Рассчитаем под ваше изделие.</dd></div><div><dt>Применение</dt><dd>Холодильники, морозильные лари, холодильные витрины.</dd></div></dl>
+          </details>
+          <div class="pcard__acts"><a class="pcard__wa" data-wa="1023-CP" href="#">Заказать</a><span class="pcard__pdf pcard__pdf--muted">Техкарта по запросу</span></div>
+        </div>
+      </article>
+      <article class="pcard rv">
+        <div class="pcard__media"><img loading="lazy" src="assets/img/b/p_2.jpg" alt="Бочки компонентов A и B и образец пены, марка 1028-WA"></div>
+        <div class="pcard__body">
+          <p class="pcard__code">GNS 1028-WA</p>
+          <h3 class="pcard__name">Заливочная пена для оконных и дверных профилей на воде</h3>
+          <p class="pcard__dn"><b>31 кг/м³</b> в свободном вспенивании</p>
+          <p class="pcard__desc">Быстро заполняет узкие полости профилей и быстро отверждается.</p>
+          <dl class="pcard__key"><div><dt>Плотность свободного вспенивания</dt><dd>31 ± 2 кг/м³. В готовом изделии выше: пену уплотняют в форме</dd></div><div><dt>Прочность на сжатие</dt><dd>&gt; 200 кПа</dd></div><div><dt>Теплопроводность</dt><dd>&lt; 0,026 Вт/(м·К)</dd></div><div><dt>Горючесть</dt><dd>B3 (DIN 4102)</dd></div></dl>
+          <details class="pcard__more">
+            <summary>Все характеристики<i aria-hidden="true"></i></summary>
+            <dl class="pcard__spec"><div><dt>Вспениватель</dt><dd>Вода, без фреонов</dd></div><div><dt>Тара</dt><dd>A (полиол): бочка 220 кг · B (изоцианат): бочка 250 кг</dd></div><div><dt>Расход и выход</dt><dd>Зависят от объёма формы и степени уплотнения. Рассчитаем под ваше изделие.</dd></div><div><dt>Применение</dt><dd>Заполнение оконных и дверных профилей, полостей конструкций.</dd></div></dl>
+          </details>
+          <div class="pcard__acts"><a class="pcard__wa" data-wa="1028-WA" href="#">Заказать</a><span class="pcard__pdf pcard__pdf--muted">Техкарта по запросу</span></div>
+        </div>
+      </article>
+      <article class="pcard rv">
+        <div class="pcard__media"><img loading="lazy" src="assets/img/b/p_1.jpg" alt="Бочки компонентов A и B и образец пены, марка 8035-LBA"></div>
+        <div class="pcard__body">
+          <p class="pcard__code">GNS 8035-LBA</p>
+          <h3 class="pcard__name">Заливочная система для сэндвич-панелей на LBA</h3>
+          <p class="pcard__dn"><b>36 кг/м³</b> в свободном вспенивании</p>
+          <p class="pcard__desc">Сердечник для сэндвич-панелей с очень низкой теплопроводностью.</p>
+          <dl class="pcard__key"><div><dt>Плотность свободного вспенивания</dt><dd>36 ± 2 кг/м³. В готовом изделии выше: пену уплотняют в форме</dd></div><div><dt>Прочность на сжатие</dt><dd>&gt; 250 кПа</dd></div><div><dt>Теплопроводность</dt><dd>&lt; 0,021 Вт/(м·К)</dd></div><div><dt>Горючесть</dt><dd>B3 (DIN 4102)</dd></div></dl>
+          <details class="pcard__more">
+            <summary>Все характеристики<i aria-hidden="true"></i></summary>
+            <dl class="pcard__spec"><div><dt>Вспениватель</dt><dd>LBA (HFO)</dd></div><div><dt>Тара</dt><dd>A (полиол): бочка 220 кг · B (изоцианат): бочка 250 кг</dd></div><div><dt>Расход и выход</dt><dd>Зависят от объёма формы и степени уплотнения. Рассчитаем под ваше изделие.</dd></div><div><dt>Применение</dt><dd>Сэндвич-панели для стен, кровли и холодильных складов.</dd></div></dl>
+          </details>
+          <div class="pcard__acts"><a class="pcard__wa" data-wa="8035-LBA" href="#">Заказать</a><span class="pcard__pdf pcard__pdf--muted">Техкарта по запросу</span></div>
+        </div>
+      </article>
+      <article class="pcard rv">
+        <div class="pcard__media"><img loading="lazy" src="assets/img/b/p_3.jpg" alt="Бочки компонентов A и B и образец пены, марка 1036-CP-Conti"></div>
+        <div class="pcard__body">
+          <p class="pcard__code">GNS 1036-CP-Conti</p>
+          <h3 class="pcard__name">Заливочная система для непрерывного производства панелей</h3>
+          <p class="pcard__dn"><b>36 кг/м³</b> в свободном вспенивании</p>
+          <p class="pcard__desc">Система для непрерывных линий производства панелей.</p>
+          <dl class="pcard__key"><div><dt>Плотность свободного вспенивания</dt><dd>36 ± 2 кг/м³. В готовом изделии выше: пену уплотняют в форме</dd></div><div><dt>Прочность на сжатие</dt><dd>&gt; 200 кПа</dd></div><div><dt>Теплопроводность</dt><dd>&lt; 0,022 Вт/(м·К)</dd></div><div><dt>Горючесть</dt><dd>B3 (DIN 4102)</dd></div></dl>
+          <details class="pcard__more">
+            <summary>Все характеристики<i aria-hidden="true"></i></summary>
+            <dl class="pcard__spec"><div><dt>Вспениватель</dt><dd>Циклопентан</dd></div><div><dt>Тара</dt><dd>A (полиол): бочка 220 кг · B (изоцианат): бочка 250 кг</dd></div><div><dt>Расход и выход</dt><dd>Зависят от объёма формы и степени уплотнения. Рассчитаем под ваше изделие.</dd></div><div><dt>Применение</dt><dd>Сэндвич-панели на непрерывных линиях.</dd></div></dl>
+          </details>
+          <div class="pcard__acts"><a class="pcard__wa" data-wa="1036-CP-Conti" href="#">Заказать</a><span class="pcard__pdf pcard__pdf--muted">Техкарта по запросу</span></div>
+        </div>
+      </article>
+      <article class="pcard rv">
+        <div class="pcard__media"><img loading="lazy" src="assets/img/b/p_3.jpg" alt="Бочки компонентов A и B и образец пены, марка 8045-CP"></div>
+        <div class="pcard__body">
+          <p class="pcard__code">GNS 8045-CP</p>
+          <h3 class="pcard__name">Заливочная пена для оконных профилей на циклопентане</h3>
+          <p class="pcard__dn"><b>38 кг/м³</b> в свободном вспенивании</p>
+          <p class="pcard__desc">Прочная пена для профилей с повышенной теплоизоляцией.</p>
+          <dl class="pcard__key"><div><dt>Плотность свободного вспенивания</dt><dd>38 ± 2 кг/м³. В готовом изделии выше: пену уплотняют в форме</dd></div><div><dt>Прочность на сжатие</dt><dd>&gt; 250 кПа</dd></div><div><dt>Теплопроводность</dt><dd>&lt; 0,021 Вт/(м·К)</dd></div><div><dt>Горючесть</dt><dd>Не указана, уточняйте</dd></div></dl>
+          <details class="pcard__more">
+            <summary>Все характеристики<i aria-hidden="true"></i></summary>
+            <dl class="pcard__spec"><div><dt>Вспениватель</dt><dd>Циклопентан</dd></div><div><dt>Тара</dt><dd>A (полиол): бочка 220 кг · B (изоцианат): бочка 250 кг</dd></div><div><dt>Расход и выход</dt><dd>Зависят от объёма формы и степени уплотнения. Рассчитаем под ваше изделие.</dd></div><div><dt>Применение</dt><dd>Заполнение оконных профилей, тёплые профильные системы.</dd></div></dl>
+          </details>
+          <div class="pcard__acts"><a class="pcard__wa" data-wa="8045-CP" href="#">Заказать</a><span class="pcard__pdf pcard__pdf--muted">Техкарта по запросу</span></div>
+        </div>
+      </article>
+      <article class="pcard rv">
+        <div class="pcard__media"><img loading="lazy" src="assets/img/b/p_2.jpg" alt="Бочки компонентов A и B и образец пены, марка 5070-WA"></div>
+        <div class="pcard__body">
+          <p class="pcard__code">GNS 5070-WA</p>
+          <h3 class="pcard__name">Заливочная система высокой плотности для декоративных панелей</h3>
+          <p class="pcard__dn"><b>74 кг/м³</b> в свободном вспенивании</p>
+          <p class="pcard__desc">Самая плотная и прочная заливочная система линейки.</p>
+          <dl class="pcard__key"><div><dt>Плотность свободного вспенивания</dt><dd>74 ± 2 кг/м³. В готовом изделии выше: пену уплотняют в форме</dd></div><div><dt>Прочность на сжатие</dt><dd>&gt; 500 кПа</dd></div><div><dt>Теплопроводность</dt><dd>&lt; 0,026 Вт/(м·К)</dd></div><div><dt>Горючесть</dt><dd>Не указана, уточняйте</dd></div></dl>
+          <details class="pcard__more">
+            <summary>Все характеристики<i aria-hidden="true"></i></summary>
+            <dl class="pcard__spec"><div><dt>Вспениватель</dt><dd>Вода, без фреонов</dd></div><div><dt>Тара</dt><dd>A (полиол): бочка 220 кг · B (изоцианат): бочка 250 кг</dd></div><div><dt>Расход и выход</dt><dd>Зависят от объёма формы и степени уплотнения. Рассчитаем под ваше изделие.</dd></div><div><dt>Применение</dt><dd>Декоративные и влагостойкие панели, в том числе для ванных комнат.</dd></div></dl>
+          </details>
+          <div class="pcard__acts"><a class="pcard__wa" data-wa="5070-WA" href="#">Заказать</a><span class="pcard__pdf pcard__pdf--muted">Техкарта по запросу</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="sec" id="benefits">
+  <div class="wrap">
+    <header class="sec__head rv">
+      <h2 class="h2">Утеплить один раз <em>и забыть о холоде</em></h2>
+    </header>
+    <div class="bento">
+      <article class="card card--media rv">
+        <video muted loop playsinline preload="none" poster="assets/v/gun.jpg" data-src="assets/v/gun.mp4"></video>
+        <div class="card__body"><h3>Монолит без швов</h3><p>Пена из пистолета заполняет каждую щель и стык и за секунды твердеет. Сквознякам и мостикам холода неоткуда взяться.</p></div>
+      </article>
+      <article class="card card--save rv">
+        <p class="card__num"><span data-count="50">50</span>%</p>
+        <h3>Меньше платите за отопление</h3>
+        <p>Дом перестаёт отапливать улицу. В старых неутеплённых зданиях расход тепла падает до половины*.</p>
+      </article>
+      <article class="card card--fast rv">
+        <h3>Быстрый монтаж</h3>
+        <p>Без каркаса, дюбелей, плёнок и подрезки плит. Бригада с установкой закрывает сотни квадратных метров за смену.</p>
+        <ol class="steps3"><li>Замер</li><li>Напыление</li><li>Готово</li></ol>
+      </article>
+      <article class="card card--thin rv">
+        <h3>Тоньше в два раза</h3>
+        <p>Толщина слоя, который держит одинаковое тепло:</p>
+        <div class="thin">
+          <div class="thin__r is-ppu"><span>ППУ GNS</span><i style="--w:5%"></i><b>6,6 см</b></div>
+          <div class="thin__r"><span>Минвата</span><i style="--w:10%"></i><b>12,6 см</b></div>
+          <div class="thin__r"><span>Дерево</span><i style="--w:36%"></i><b>45 см</b></div>
+          <div class="thin__r"><span>Кирпич</span><i style="--w:100%"></i><b>2,1 м</b></div>
+        </div>
+      </article>
+      <article class="card card--media card--wide rv">
+        <img loading="lazy" src="assets/v/app_found.jpg" alt="">
+        <div class="card__body"><h3>Не боится влаги</h3><p>Закрытая ячейка не впитывает воду, поэтому подходит для фундамента, подвала и кровли. Это сразу и утепление, и гидроизоляция.</p></div>
+      </article>
+    </div>
+    <p class="foot rv">* По данным производителя GNS, для старых плохо утеплённых зданий. Точная экономия зависит от объекта.</p>
+  </div>
+</section>
+
+<!-- THERMAL -->
+<section class="sec sec--dark" id="thermal">
+  <div class="wrap">
+    <div class="therm__top">
+      <header class="sec__head rv">
+        <h2 class="h2">Куда уходят <em>ваши деньги</em></h2>
+        <p class="lead-txt">Слева дом без утепления, справа с ППУ. Потяните шторку и переключите сезон.</p>
+      </header>
+      <div class="season rv" id="season" role="tablist">
+        <span class="season__pill" id="seasonPill"></span>
+        <button class="on" data-s="winter" role="tab">Зима −25°</button>
+        <button data-s="summer" role="tab">Лето +40°</button>
+      </div>
+    </div>
+    <div class="therm rv" id="thermStage">
+      <canvas id="thermCv"></canvas>
+      <div class="therm__div" id="thermDiv"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></i></div>
+      <span class="therm__lbl therm__lbl--l">Без утепления</span>
+      <span class="therm__lbl therm__lbl--r">С ППУ</span>
+      <div class="therm__read therm__read--l"><span>в доме</span><b id="rL">+15°</b></div>
+      <div class="therm__read therm__read--r"><span>в доме</span><b id="rR">+22°</b></div>
+    </div>
+    <div class="therm__scale"><span id="scMin">−27°</span><i></i><span id="scMax">+26°</span></div>
+    <div class="therm__msg">
+      <p class="rv"><b>Зимой</b> стены и крыша без утепления светятся: через них уходит тепло, за которое вы платите. С ППУ тепло остаётся внутри, и котёл работает меньше.</p>
+      <p class="rv"><b>Летом</b> раскалённая кровля прогревает комнаты. Слой ППУ работает как термос: внутри прохладно, кондиционер включается реже.</p>
+    </div>
+  </div>
+</section>
+
+<!-- APPLICATIONS -->
+<section class="sec" id="apps">
+  <div class="wrap">
+    <header class="sec__head sec__head--row rv">
+      <h2 class="h2">Реальные объекты: <em>от дома до склада</em></h2>
+      <p class="lead-txt">Пена держится на бетоне, кирпиче, металле, дереве и OSB. Наведите на карточку, чтобы увидеть напыление.</p>
+    </header>
+    <div class="apps">
+      <article class="app rv"><img loading="lazy" src="assets/v/app_house.jpg" alt=""><video muted loop playsinline preload="none" data-src="assets/v/app_house.mp4"></video><h3>Частные дома</h3></article>
+      <article class="app rv"><img loading="lazy" src="assets/v/app_hangar.jpg" alt=""><video muted loop playsinline preload="none" data-src="assets/v/app_hangar.mp4"></video><h3>Ангары</h3></article>
+      <article class="app rv"><img loading="lazy" src="assets/v/app_cold.jpg" alt=""><video muted loop playsinline preload="none" data-src="assets/v/app_cold.mp4"></video><h3>Склады и холод</h3></article>
+      <article class="app rv"><img loading="lazy" src="assets/v/app_found.jpg" alt=""><video muted loop playsinline preload="none" data-src="assets/v/app_found.mp4"></video><h3>Фундаменты</h3></article>
+      <article class="app rv"><img loading="lazy" src="assets/v/sf_attic.jpg" alt=""><video muted loop playsinline preload="none" data-src="assets/v/sf_attic.mp4"></video><h3>Мансарды</h3></article>
+      <article class="app rv"><img loading="lazy" src="assets/v/app_roof.jpg" alt=""><video muted loop playsinline preload="none" data-src="assets/v/app_roof.mp4"></video><h3>Кровли</h3></article>
+      <article class="app rv"><img loading="lazy" src="assets/v/app_industry.jpg" alt=""><video muted loop playsinline preload="none" data-src="assets/v/app_industry.mp4"></video><h3>Цеха и паркинги</h3></article>
+      <article class="app rv"><img loading="lazy" src="assets/v/app_panel.jpg" alt=""><video muted loop playsinline preload="none" data-src="assets/v/app_panel.mp4"></video><h3>Панели и модули</h3></article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" id="faq">
+  <div class="wrap faq-wrap">
+    <header class="sec__head rv"><h2 class="h2">Коротко <em>о главном</em></h2></header>
+    <div class="faq rv">
+      <details><summary>Вы делаете монтаж?<i></i></summary><p>Нет, мы поставляем сырьё. Под ваш объект порекомендуем бригаду из нашего пула проверенных подрядчиков, которые работают на материале GNS. Договор на работы вы заключаете с бригадой напрямую.</p></details>
+      <details><summary>Что входит в поставку?<i></i></summary><p>Два компонента: A (полиол) в бочках по 220 кг и B (изоцианат) в бочках по 250 кг. Поможем подобрать марку и рассчитать нужное количество.</p></details>
+      <details><summary>Это безопасно для дома?<i></i></summary><p>Да. После отверждения пенополиуретан инертен: его используют в холодильниках, мебели и строительстве по всему миру. На время напыления в помещении не должно быть людей, после работ его проветривают.</p></details>
+      <details><summary>Будет ли запах?<i></i></summary><p>Только во время работ и в первые часы после. После проветривания запах уходит.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="wrap cta__in rv">
+    <h2 class="h2">Узнайте стоимость <em>сырья</em> для вашего объекта</h2>
+    <div class="cta__acts">
+      <a class="btn btn--primary" href="#top">Рассчитать стоимость</a>
+      <a class="cta__tel" href="tel:+77015756789">8 701 575 67 89</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr__in">
+    <span>© GNS Казахстан</span>
+    <span>г. Алматы, ул. Бекмаханова, 95А</span>
+    <a href="https://www.instagram.com/gns.kz1" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://wa.me/77015756789" target="_blank" rel="noopener" class="js-wa">WhatsApp</a>
+  </div>
+</footer>
+
+<a class="fab js-wa" href="https://wa.me/77015756789" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2z"/></svg></a>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
